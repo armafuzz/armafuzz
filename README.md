@@ -77,16 +77,6 @@
 
 <br/>
 
-<!-- 6. GITHUB TELEMETRY (OBSISIAN & GOLD) -->
-<div align="center">
-  <h3>— METRICS —</h3>
-  <br/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=armafuzz&show_icons=true&bg_color=09090b&border_color=27272a&title_color=d4af37&icon_color=d4af37&text_color=e4e4e7" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=armafuzz&layout=compact&bg_color=09090b&border_color=27272a&title_color=d4af37&text_color=e4e4e7" />
-</div>
-
-<br/>
-
 <!-- 7. BEYOND CODE -->
 <div align="center">
   <sub><i>Di luar kode: bermusik bersama <b>BORABORE</b> — menulis lirik, memainkan instrumen, dan merancang artwork.</i></sub>
