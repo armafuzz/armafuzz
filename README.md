@@ -1,16 +1,19 @@
 <div align="center">
 
-# Arma
-**Informatics Student · Full-Stack Web Developer**
+  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:0d1117,50:1e3a8a,100:0d1117&height=6&section=header" width="100%" />
 
-<sub>Membangun aplikasi web yang terstruktur, fungsional, dan nyaman dipandang.</sub>
+  <br/>
 
-<br/>
+  # Arma
+  **Informatics Student · Full-Stack Web Developer**
 
-[GitHub](https://github.com/armafuzz) · [Email](mailto:email-kamu@contoh.com) · [LinkedIn](https://linkedin.com/in/nama-kamu)
+  <sub>Membangun aplikasi web yang terstruktur, fungsional, dan nyaman dipandang.</sub>
+
+  <br/><br/>
+
+  [GitHub](https://github.com/armafuzz) · [Email](mailto:email-kamu@contoh.com) · [LinkedIn](https://linkedin.com/in/nama-kamu)
 
 </div>
-
 <br/>
 
 ---
