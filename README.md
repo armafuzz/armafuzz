@@ -1,34 +1,57 @@
-<h1 align="center">Arma</h1>
+<div align="center">
 
-<p align="center">
-  <strong>Full-Stack Web Developer & Informatics Student</strong><br>
-  Building clean backend architectures, modular interfaces, and visual experiences.
-</p>
+# Arma
+**Informatics Student · Full-Stack Web Developer**
 
-<p align="center">
-  <a href="https://github.com/armafuzz">GitHub</a> &nbsp;·&nbsp;
-  <a href="mailto:email-kamu@contoh.com">Email</a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/nama-kamu">LinkedIn</a>
-</p>
+<sub>Membangun aplikasi web yang terstruktur, fungsional, dan nyaman dipandang.</sub>
 
-<br>
+<br/>
 
-### Selected Work
+[GitHub](https://github.com/armafuzz) · [Email](mailto:email-kamu@contoh.com) · [LinkedIn](https://linkedin.com/in/nama-kamu)
 
-* **Sistem Informasi Penjualan** — RESTful API backend built with Laravel (Service Layer, Form Request, Dependency Injection, Database Transaction).
-* **Trip Circle** — Responsive web interface engineered with Vue 3 and Tailwind CSS.
-* **Virtual Tour 360° Pura Alas Angker** — Web-based 360-degree virtual tour utilizing image stitching for cultural documentation.
+</div>
 
-<br>
+<br/>
 
-### Tech Stack
+---
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,html,css,js,vue,vite,tailwind,vscode,git,github,py,ps,blender&perline=8&theme=dark" />
-</p>
+### Tentang
 
-<br>
+Mahasiswa Informatika yang tertarik pada pengembangan web *full-stack*, arsitektur *backend* yang rapi, serta desain antarmuka. Saat ini aktif menjalani magang pengembangan perangkat lunak dan menyusun tugas akhir berbasis web.
 
-<p align="center">
-  <sub>Informatics Student &nbsp;·&nbsp; Currently Interning &nbsp;·&nbsp; Musician @ BORABORE</sub>
-</p>
+---
+
+### Proyek Pilihan
+
+| Proyek | Ringkasan | Teknologi |
+| :--- | :--- | :--- |
+| **Sistem Informasi Penjualan** | Pengembangan *backend* RESTful API dengan *Service Layer*, *Form Request*, *Dependency Injection*, *Database Transaction*, dan Eloquent ORM. | `Laravel` `MySQL` `Bruno` |
+| **Trip Circle** | Pengembangan antarmuka web modern dengan komponen modular dan tata letak responsif. | `Vue 3` `Tailwind CSS` `Vite` |
+| **Virtual Tour 360° Pura Alas Angker** | Perancangan web *virtual tour* 360 derajat berbasis *image stitching* untuk dokumentasi budaya Desa Adat Kubu. | `Web` `Image Stitching` |
+
+---
+
+### Teknologi & Perangkat
+
+<div align="center">
+  <br/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=php,laravel,mysql,html,css,js,vue,vite,tailwind,vscode,git,github,py,ps,blender&perline=8&theme=dark" alt="Tech Stack" />
+  </a>
+  <br/><br/>
+  <sub>Juga akrab dengan: Neo4j · Bruno · XAMPP · phpMyAdmin · SQLyog · OpenCV · Canva</sub>
+</div>
+
+---
+
+### Di Luar Kode
+
+Bermusik bersama **BORABORE** — menulis lirik, memainkan instrumen, serta merancang logo, *artwork*, dan kemasan rilis fisik.
+
+<br/>
+
+---
+
+<div align="center">
+  <sub>© 2026 Arma · <a href="https://github.com/armafuzz">armafuzz</a></sub>
+</div>
